@@ -15,7 +15,6 @@ class Solution:
             if i == n and j == m:
                 return diff == 0
 
-            # Process digits in s1
             if i < n and s1[i].isdigit():
 
                 num = 0
@@ -30,7 +29,6 @@ class Solution:
                         memo[(i, j, diff)] = True
                         return True
 
-            # Process digits in s2
             if j < m and s2[j].isdigit():
 
                 num = 0
@@ -45,7 +43,6 @@ class Solution:
                         memo[(i, j, diff)] = True
                         return True
 
-            # Extra characters from s1
             if diff > 0:
 
                 if j < m and s2[j].isalpha():
@@ -54,7 +51,6 @@ class Solution:
                         memo[(i, j, diff)] = True
                         return True
 
-            # Extra characters from s2
             elif diff < 0:
 
                 if i < n and s1[i].isalpha():
@@ -63,7 +59,6 @@ class Solution:
                         memo[(i, j, diff)] = True
                         return True
 
-            # Both characters must match
             else:
 
                 if i < n and j < m:
