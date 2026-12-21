@@ -1,16 +1,17 @@
 
-from functools import lru_cache
-
 class Solution:
     def possiblyEquals(self, s1: str, s2: str) -> bool:
 
         n = len(s1)
         m = len(s2)
 
-        @lru_cache(None)
+        memo = {}
+
         def dfs(i, j, diff):
 
-            # Both strings processed
+            if (i, j, diff) in memo:
+                return memo[(i, j, diff)]
+
             if i == n and j == m:
                 return diff == 0
 
@@ -26,6 +27,7 @@ class Solution:
                     k += 1
 
                     if dfs(k, j, diff + num):
+                        memo[(i, j, diff)] = True
                         return True
 
             # Process digits in s2
@@ -40,6 +42,7 @@ class Solution:
                     k += 1
 
                     if dfs(i, k, diff - num):
+                        memo[(i, j, diff)] = True
                         return True
 
             # Extra characters from s1
@@ -48,6 +51,7 @@ class Solution:
                 if j < m and s2[j].isalpha():
 
                     if dfs(i, j + 1, diff - 1):
+                        memo[(i, j, diff)] = True
                         return True
 
             # Extra characters from s2
@@ -56,9 +60,10 @@ class Solution:
                 if i < n and s1[i].isalpha():
 
                     if dfs(i + 1, j, diff + 1):
+                        memo[(i, j, diff)] = True
                         return True
 
-            # Both sides are aligned
+            # Both characters must match
             else:
 
                 if i < n and j < m:
@@ -68,8 +73,10 @@ class Solution:
                         if s1[i] == s2[j]:
 
                             if dfs(i + 1, j + 1, 0):
+                                memo[(i, j, diff)] = True
                                 return True
 
+            memo[(i, j, diff)] = False
             return False
 
         return dfs(0, 0, 0)
