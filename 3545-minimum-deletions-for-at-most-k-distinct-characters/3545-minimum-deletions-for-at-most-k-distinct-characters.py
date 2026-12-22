@@ -6,9 +6,7 @@ class Solution:
             freq[ch] = freq.get(ch, 0) + 1
 
         counts = sorted(freq.values())
-
         ans = 0
-
         while len(counts) > k:
             ans += counts.pop(0)
 
