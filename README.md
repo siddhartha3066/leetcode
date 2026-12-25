@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0513-find-bottom-left-tree-value](https://github.com/siddhartha3066/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/siddhartha3066/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/siddhartha3066/leetcode/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/siddhartha3066/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/siddhartha3066/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/siddhartha3066/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/siddhartha3066/leetcode/tree/master/1254-number-of-closed-islands) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/siddhartha3066/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/siddhartha3066/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0617-merge-two-binary-trees](https://github.com/siddhartha3066/leetcode/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/siddhartha3066/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/siddhartha3066/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddhartha3066/leetcode/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/siddhartha3066/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/siddhartha3066/leetcode/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/siddhartha3066/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/siddhartha3066/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/siddhartha3066/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/siddhartha3066/leetcode/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/siddhartha3066/leetcode/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/siddhartha3066/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -432,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/siddhartha3066/leetcode/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/siddhartha3066/leetcode/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/siddhartha3066/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/siddhartha3066/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Bracket Sequences
 |  |
